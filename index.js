@@ -199,7 +199,9 @@ function splitText (index)
     Q3-   == -->compare between only values 
         === --> compare between data type and value 
 ========================================================================================================================
-    Q4- 
+    Q4- try and catch we use it to handle the error while code working 
+    try ==> my code working in try scope and if there is an exception will go to catch block
+    catch ==> trying to handel the  code error 
 ========================================================================================================================
     Q5-  type conversion:   you convert the data type before you use it using Number() method 
     let x= "4"
