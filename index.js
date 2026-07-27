@@ -179,7 +179,7 @@ function splitText (index)
 
 /*
     Q1-  for     ==> for is looping in js use it to loop in array and in it i can use conditions and it has limit i can put it 
-        forEach ==>
+        forEach ==> array method looping on array and can do another array method in the same time 
 ========================================================================================================================
     Q2- hoisting ==> hoisting is imagine you taking all variables before running and put it in the laxical scope 
     {
@@ -213,6 +213,4 @@ function splitText (index)
     console.log(x*y) == 18
     console.log(y-x) == 3
     console.log(y+x) == 36
-
-
 */
