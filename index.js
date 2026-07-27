@@ -214,3 +214,32 @@ function splitText (index)
     console.log(y-x) == 3
     console.log(y+x) == 36
 */
+
+//! Bonus Solve the problem 
+
+let counter =(userNum)=>{
+    let data = userNum;
+    return {
+        increment:()=>{
+        return data++
+        },
+        decrement:()=>{
+        return data--
+        },
+        reset:()=>{
+            data = userNum;
+            return data= userNum;
+        }
+    }
+}
+// let invokeCount = counter(10)
+// invokeCount.decrement()
+// console.log(invokeCount.decrement());
+// invokeCount.reset()
+// console.log(invokeCount.reset());
+// invokeCount.increment()
+// console.log(invokeCount.increment());
+
+
+
+//to see result you should uncomment the comments
